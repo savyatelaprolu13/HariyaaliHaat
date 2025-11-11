@@ -1,0 +1,94 @@
+.products-item-veg {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgb(26, 2, 2);
+  overflow: hidden;
+  margin-top: 10px;
+  transition: transform 0.2s, box-shadow 0.2s, min-height 0.2s; /* Add transition for smooth height change */
+  padding: 20px;
+  display: flex;
+  flex-direction: column; /* Ensure content flows vertically */
+  width: 100%;
+  min-width: 30px;
+  justify-content: space-between;
+  min-height: 380px; /* Default height */
+  background-color: rgb(255, 255, 255);
+}
+
+
+
+.products-item-veg:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-item-veg-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.products-item-veg p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.products-container-veg {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+  padding: 20px;
+}
+
+
+.content
+{
+  text-align: left;
+    margin-top: 15px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+.search-container-veg {
+  margin: 20px 10px 20px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  width: 1000px;
+  /* Change background color as needed */
+}
+
+
+/* Style for the search input */
+.search-input-veg {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px; /* Rounded corners on the left side */
+  width: 300px; /* Adjust width as needed */
+  outline: none;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.search-input-veg:focus {
+  border-color: #79ac78; /* Highlight border on focus */
+}
+
+/* Style for the search button */
+.search-button-veg {
+  background-color: #79ac78;
+  border: none;
+  border-radius: 0 5px 5px 0; /* Rounded corners on the right side */
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  width: auto;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.search-button-veg:hover {
+  background-color: #79ac78; /* Darker shade on hover */
+}

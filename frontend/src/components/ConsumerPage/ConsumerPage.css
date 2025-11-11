@@ -1,0 +1,170 @@
+.nothing {
+  width: 100%;
+  height: 74px;
+}
+
+.crop-container {
+  width: 100%;
+  height: 455px;
+  overflow: hidden;
+}
+
+.crop-image {
+  width: 100%;
+  height: 100%;
+  object-fit:cover;
+  /* This property sets the alignment to the top */
+}
+/* FarmerPage.css */
+.type-writer-container {
+  position: absolute;
+  top: 25%; /* Adjust as needed */
+  left: 10%; /* Adjust as needed */
+
+  max-width: 40%;
+  display: flex;
+}
+
+.writer {
+  font-size: 25px; /* Adjust font size */
+  font-weight: 700;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.categories-div {
+  margin: 20px 0 20px 0;
+
+  width: auto;
+}
+.first-word {
+  font-size: 24px;
+  color: black;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+.second-word {
+  font-size: 24px;
+  color: #79ac78;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+.request-product {
+  padding: 10px 15px; /* Adjust padding to reduce width */
+  border-radius: 10px;
+  background-color: hsl(49, 37%, 62%);
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  max-width: 250px; /* Set a maximum width */
+  overflow: hidden; /* Hide any content that exceeds the max-width */
+  white-space: nowrap; /* Prevent wrapping of text */
+  margin: 0;
+}
+.plus {
+  font-size: 25px;
+  font-weight: 500px;
+  margin-right: 10px;
+}
+
+/* Add this style to your CSS file */
+.product-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px; /* Adjust as needed, or use 'space-around' or 'space-evenly' */
+}
+.go-to-page {
+  font-size: 25px;
+  font-weight: 500px;
+  margin-right: 10px;
+  width: auto;
+  height: 50px;
+}
+
+.navbar {
+  font-family: "Open Sans", sans-serif;
+  background-color: #b3c6cd;
+  background-color:#5dc167;
+  color: white;
+}
+
+.navbar-icon {
+  display: flex;
+}
+
+.cart {
+  height: 35px;
+  width: 35px;
+  margin-top: 5px;
+  margin-right: 40px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.cart:hover {
+  transform: scale(1.2);
+}
+
+.login {
+  padding: 10px;
+  border-radius: 10px;
+  margin-right: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #ced4d7; /* Choose your preferred color */
+  color: #0c0b0b; /* Set text color to contrast with the background */
+  text-decoration: none; /* Remove default underline for links */
+  display: inline-block;
+  transition: transform 0.3s ease-in-out;
+}
+.login:hover {
+  transform: scale(1.2);
+}
+
+.home {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0c0b0b;
+  transition: transform 0.3s ease-in-out;
+  text-decoration: none;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+.home:hover {
+  transform: scale(1.2);
+}
+.menu {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0c0b0b;
+  transition: transform 0.3s ease-in-out;
+  text-decoration: none;
+  margin-top: 10px;
+  margin-right: 20px;
+}
+
+.dropdown-menu {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0c0b0b;
+  transition: transform 0.3s ease-in-out;
+  text-decoration: none;
+  margin-top: 0px;
+  margin-right: 20px;
+}
+.dropdown-item:hover {
+  transform: scale(1.1);
+}
+
+.topic-category{
+  background-color: #79ac788a;
+  height:40px;
+  font-size: 24px;
+  font-weight: bold;
+  align-items: center;
+  border-radius: 10px;
+  width:50%;
+}

@@ -1,0 +1,157 @@
+.add-product-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #edf3e9;
+  background-image: url("C:\CodeMarketPlace\HaryaliHaat\CropMaeketplace-main\frontend\public\AddNewProduct\background.jpeg");
+  background-size: cover;
+  background-position: center;
+  padding: 10px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.add-product-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  margin-top: 100px;
+  max-width: 800px;
+}
+
+.add-product-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.add-product-form input,
+.add-product-form select {
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.add-product-form input[type="file"] {
+  padding: 5px;
+}
+
+.add-product-form button {
+  grid-column: span 2; /* Stretch button across both columns */
+  padding: 5px;
+  font-size: 1.2rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-product-form button:hover {
+  background-color: #45a049;
+}
+
+@media (max-width: 768px) {
+  .add-product-form {
+    grid-template-columns: 1fr; /* Single-column layout for smaller screens */
+  }
+
+  .add-product-form button {
+    grid-column: span 1;
+  }
+}
+.add-product-page {
+  display: flex;
+  flex-direction: column; /* Stack heading and form vertically */
+  align-items: center;
+  height: 100vh;
+  background-color: #edf3e9;
+  background-image: url("C:\CodeMarketPlace\HaryaliHaat\CropMaeketplace-main\frontend\public\AddNewProduct\background.jpeg");
+  background-size: cover;
+  background-position: center;
+  padding: 10px;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+h3{
+  font-family: cursive;
+  color: rgb(3, 3, 94);
+}
+.add-product-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 800px;
+}
+
+.add-product-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.add-product-form input,
+.add-product-form select {
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.add-product-form button {
+  grid-column: span 2; /* Stretch button across both columns */
+  padding: 10px;
+  font-size: 1.2rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-product-form button:hover {
+  background-color: #45a049;
+}
+
+@media (max-width: 768px) {
+  .add-product-form {
+    grid-template-columns: 1fr; /* Single-column layout for smaller screens */
+  }
+
+  .add-product-form button {
+    grid-column: span 1;
+  }
+}

@@ -1,0 +1,124 @@
+.login-container {
+  display: flex; /* Use flexbox for layout */
+  justify-content: center; /* Center content horizontally */
+  align-items: center; /* Center content vertically */
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 50px 10px 50px 10px;
+  border: 1px solid #ffffff;
+  border-radius: 1px;
+  background-color: #40b540b7;
+  background-image: url("C:\CodeMarketPlace\HaryaliHaat\CropMaeketplace-main\frontend\public\AddNewProduct\loginbackground.jpeg");
+  background-repeat: no-repeat; /* Prevent the image from repeating */
+  background-size: cover; /* Ensure the image covers the container */
+  background-position: center; /* Center the image */
+}
+.login-inner-container {
+
+  width: 50%; /* Take up half of the container */
+  padding-left: 75px; /* Add some spacing */
+  display: flex; /* Use flexbox for layout */
+  justify-content: center; /* Center content horizontally */
+  align-items: center; /* Center content vertically */
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 10px 50px 10px;
+  border-radius: 5px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.login-image {
+  width: 40%; /* Take up half of the container */
+  text-align: center; /* Center the image horizontally */
+}
+
+.img-login {
+  max-width: 100%;
+  width: 450px;
+  height: 450px;
+  border-radius: 26px;
+  margin-left: 20px;
+  /* Ensure the image doesn't overflow */
+}
+
+.login-inner-container h3 {
+  margin-bottom: 40px;
+  color: #333;
+  text-align: center;
+}
+
+.email label,
+.password label {
+  margin-left: 10px;
+  margin-bottom: 5px;
+}
+
+.email input,
+.password input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+.email ::placeholder,
+.password ::placeholder {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+.login-button {
+  width: 100%;
+  padding: 10px 100px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #09af06;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.login-button:hover {
+  background-color: #025502ac;
+}
+
+.checkbox-container {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.checkbox {
+  margin-left: 5px;
+  margin-bottom: 5px;
+}
+
+.text {
+  margin-left: 10px;
+}
+
+.text-register {
+  margin-top: 50px;
+}
+.text-register a {
+  color: #f8f4f1; /* Replace with your desired color */
+}
+
+.text-register a:hover {
+  color: #545251; /* Optional: Change color on hover */
+}
+
+.text-forgot-password a{
+
+ color: #f8f4f1; 
+}

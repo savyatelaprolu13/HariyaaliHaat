@@ -1,0 +1,111 @@
+.navbar {
+  display: flex;
+  align-items: center; /* Vertically centers logo and links */
+  justify-content: space-between; /* Separates logo from navigation items */
+  padding: 10px; /* Adjust as needed */
+  background-color: #0010025a;
+  
+}
+
+.navbar.minimal {
+  justify-content: center; /* Center the logo for minimal navbar */
+  padding: 10px;
+}
+
+.navbar-icon {
+  max-width: 200px;
+  height: auto;
+}
+
+/* Cart icon styles */
+.cart {
+  height: 35px;
+  width: 35px;
+  margin-top: 5px;
+  margin-right: 40px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.cart:hover {
+  transform: scale(1.2);
+}
+
+/* Login button */
+.login {
+  padding: 10px;
+  border-radius: 10px;
+  margin-right: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #ced4d7;
+  color: #0c0b0b;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.3s ease-in-out;
+}
+
+.login:hover {
+  transform: scale(1.2);
+}
+
+/* Home link */
+.home1{
+  font-size: 18px;
+  font-weight: 600;
+  color: #0c0b0b;
+  transition: transform 0.3s ease-in-out;
+  text-decoration: none;
+  margin-top: 5px;
+  margin-right: 20px;
+}
+
+.home1:hover {
+  transform: scale(1.2);
+}
+
+/* Dropdown menu and items */
+.dropdown-menu {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0c0b0b;
+  text-decoration: none;
+  margin-top: 0;
+}
+
+.dropdown-item:hover {
+  transform: scale(1.1);
+}
+
+/* About button */
+.about1 {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0c0b0b;
+  transition: transform 0.3s ease-in-out;
+  text-decoration: none;
+  margin-top: 7px;
+  margin-right: 20px;
+  margin-bottom: 8px;
+}
+
+
+.about1:hover {
+  transform: scale(1.2);
+}
+
+/* Translate dropdown toggle */
+.dropdown-toggle {
+  padding: 10px;
+  border-radius: 10px;
+  margin-right: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #ced4d7;
+  color: #0c0b0b;
+  text-decoration: none;
+  transition: transform 0.3s ease-in-out;
+}
+
+.dropdown-toggle:hover {
+  transform: scale(1.2);
+}

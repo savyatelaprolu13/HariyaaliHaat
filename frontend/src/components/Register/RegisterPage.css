@@ -1,0 +1,158 @@
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Center the form vertically */
+  width: 100%;
+  padding: 22px 20px;
+  background-color: #f5f5f5; /* Neutral background for better contrast */
+  background-image: url("C:\CodeMarketPlace\HaryaliHaat\CropMaeketplace-main\frontend\public\AddNewProduct\loginbackground.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 90vh;
+  overflow: hidden; /* Prevent scrolling */
+}
+
+.signup-form {
+  margin-top: 60px;;
+  background: rgba(255, 255, 255, 0.9); /* Slightly transparent white for a modern look */
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  padding: 30px 20px;
+  border-radius: 15px; /* Softer, rounded corners */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Stronger shadow for a lifted appearance */
+  width: 90%; /* Adjusted width for responsiveness */
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-heading {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px; /* Larger font for more emphasis */
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif; /* Modern and clean font */
+  letter-spacing: 1px;
+}
+
+.form-columns {
+  display: flex;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+  gap: 20px; /* Consistent spacing between columns */
+}
+
+.form-column {
+  width: 48%; /* Equal width for larger screens */
+}
+
+@media (max-width: 768px) {
+  .form-column {
+    width: 100%; /* Full-width for small screens */
+  }
+}
+
+.form-group {
+  margin-bottom: 20px;
+  box-sizing: border-box; 
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #444;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 5px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px; /* Rounded corners for fields */
+  background: #f9f9f9; /* Light background for input fields */
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  box-sizing: border-box; /* Ensures padding doesn't affect field width */
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #6a11cb;
+  box-shadow: 0 0 8px rgba(106, 17, 203, 0.5);
+  background: #fff;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.error {
+  color: #e63946;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.submit-button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 5px; /* Adjusted for better balance */
+}
+
+.submit-button {
+  padding: 14px 24px;
+  font-size: 18px;
+  color: #fff;
+  background: linear-gradient(45deg, #11cb3c, hsl(122, 95%, 34%)); /* Gradient button */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bold;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(45deg, hsl(122, 95%, 34%), hsl(143, 95%, 31%)); /* Reverse gradient on hover */
+}
+
+.redirect-text {
+  text-align: center;
+  margin-top: 20px;
+  color: #444;
+  font-size: 14px;
+}
+
+.redirect-text a {
+  color: #6a11cb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.redirect-text a:hover {
+  text-decoration: underline;
+  color: #2575fc;
+}
+
+/* Add a subtle animation on form load */
+.signup-form {
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
